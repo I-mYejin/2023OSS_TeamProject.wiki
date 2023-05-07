@@ -1,4 +1,4 @@
-#### 2022_01 OSS MiniProject
+#### 2023_02 OSS TeamProject
 
 <p align="center"><img src="https://cdn.pixabay.com/photo/2016/06/20/22/24/robot-1470108_1280.png" height="180px" width="300px"></p>
 
