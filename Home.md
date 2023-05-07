@@ -3,10 +3,10 @@
 <p align="center"><img src="https://cdn.pixabay.com/photo/2016/06/20/22/24/robot-1470108_1280.png" height="180px" width="300px"></p>
 
 
-
 <div align="center">
 
-### J가 되고 싶은 P들을 위한, 더 부지런한 J가 되고 싶은 사람을 위한 서비스
+### J가 되고 싶은 P들을 위한, 
+더 부지런한 J가 되고 싶은 사람을 위한 서비스
 - - -
 과제는 여러 개지만 당신은 동시에 여러 과제를 수행할 수 없습니다.
 
