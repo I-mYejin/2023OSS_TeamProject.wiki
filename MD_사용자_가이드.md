@@ -4,7 +4,7 @@
 <br/>
 
 ## 🔎 일정 추가 기능 [addTodo 함수] 🔎
-<p ![image](https://github.com/I-mYejin/2023OSS_TeamProject/assets/127292731/02fe67fd-6fe3-4dcd-8133-0755851518fe) height="500px" width="400px" ></p>
+<img src="https://user-images.githubusercontent.com/127292731/239926538-693bb043-8432-48eb-a6b2-fbcd7ba9a8c9.png" height="300px" width="290px">
 - 일정(제목, 마감일, 예상 소요 시간) 추가하는 기능
 - 제목부터 마감일, 예상되는 소요시간까지! 놓치지 않게 메모하기~
 <br/><br/>
