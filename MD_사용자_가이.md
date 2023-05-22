@@ -1,6 +1,6 @@
 # 1Jung
 
-<p align="center"><img src="https://cdn-icons-png.flaticon.com/512/5199/5199930.png" height="300px" width="250px"></p>
+<p align="center"><img src="https://cdn-icons-png.flaticon.com/512/5199/5199930.png" height="300px" width="270px"></p>
 <br/>
 
 ## 🔎 일정 추가 기능 [addTodo 함수] 🔎
