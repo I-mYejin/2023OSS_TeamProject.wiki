@@ -17,13 +17,13 @@
 <br/><br/>
 
 ## 🔎 일정 수정 기능 [updateTodo 함수] 🔎
-<img src="https://user-images.githubusercontent.com/127292731/239928083-a645913c-ce3e-4ca2-92a3-b5983de41d60.png" height="500px" width="490px"><br/>
+<img src="https://user-images.githubusercontent.com/127292731/239928083-a645913c-ce3e-4ca2-92a3-b5983de41d60.png" height="500px" width="500px"><br/>
 - 내가 선택한 일정을 수정하는 기능
 - 제목, 마감일, 예상 소요시간에 변동이 있다면 수정하기
 <br/><br/>
 
 ## 🔎 일정 완료 기능 [completeTodo/completeTodoIndex 함수] 🔎
-<img src="https://user-images.githubusercontent.com/127292731/239928278-5f3ff784-1e7c-4e8a-8ca4-01bfa47e3918.png" height="500px" width="300px"><br/>
+<img src="https://user-images.githubusercontent.com/127292731/239928278-5f3ff784-1e7c-4e8a-8ca4-01bfa47e3918.png" height="500px" width="400px"><br/>
 - 완료한 일정에 체크표시 해주는 기능
 - 완료한 일정은 헷갈리지 않게 체크표시로 구분해주기
 <br/><br/>
